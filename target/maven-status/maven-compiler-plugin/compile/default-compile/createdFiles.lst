@@ -1,0 +1,8 @@
+com\example\demo\dto\RegisterRequest.class
+com\example\demo\DemoApplication.class
+com\example\demo\entity\User.class
+com\example\demo\controller\AuthController.class
+com\example\demo\security\SecurityConfig.class
+com\example\demo\dto\LoginRequest.class
+com\example\demo\repository\UserRepository.class
+com\example\demo\security\JwtUtils.class
